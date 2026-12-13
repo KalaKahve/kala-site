@@ -1,0 +1,17 @@
+ayar,deger,onaylandi,aciklama
+isletme_adi,KALA,evet,Sitede görünen ad
+adres,"Göztepe, Çimenzar Sk. No:6-6A, 34730 Kadıköy/İstanbul",evet,Google'daki adresle birebir aynı yazın
+whatsapp,90XXXXXXXXXX,hayır,"WhatsApp Business numarası: başında 90, boşluksuz, 12 rakam (örnek biçim: 905xxxxxxxxx)"
+telefon,,hayır,"Arama için sabit/mobil numara (isteğe bağlı), +90 ile"
+instagram,kalakahvesi,evet,@ işareti olmadan
+acilis_tarihi,2027-01-01,evet,YYYY-AA-GG. Bu tarihten önce sipariş gönderilemez
+hafta_ici_acilis,07:00,hayır,Pazartesi–Cuma açılış (SS:DD)
+hafta_ici_kapanis,21:00,hayır,Pazartesi–Cuma kapanış
+hafta_sonu_acilis,08:00,hayır,Cumartesi–Pazar açılış
+hafta_sonu_kapanis,21:00,hayır,Cumartesi–Pazar kapanış
+dukkan_durumu,otomatik,evet,"otomatik = saate göre · açık · kapalı (bayram, arıza vb.; ertesi gün otomatik'e çevirin)"
+sabah_menusu_bitis,10:00,hayır,Bu saate kadar yalnız sabah_menusu = evet olan ürünler satılır
+varis_secenekleri,"5,10,15",evet,"Yoldayım düğmeleri (dakika, virgülle)"
+siparis_dilim_dk,30,evet,Daha sonra al: saat seçenekleri arası dakika
+yol_tarifi,,hayır,"Marmaray'dan yürüyüş tarifi (ör. hangi çıkış, kaç dakika). Yerinde ölçüp yazın"
+alan_adi,kalakahve.com,evet,Squarespace üzerinden alındı

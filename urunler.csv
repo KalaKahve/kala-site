@@ -1,0 +1,31 @@
+kategori,ad,miktar,fiyat_fincan,fiyat_algotur,aciklama,seker_sor,hizli_siparis,tukendi,sabah_menusu,sira,onaylandi
+Kahveler,Türk kahvesi,,120,110,"Gözünün önünde çekilir, cezvede pişer.",evet,evet,hayır,evet,1,hayır
+Kahveler,Duble Türk kahvesi,,140,,Yalnız fincanda.,evet,hayır,hayır,evet,2,hayır
+Kahveler,Necmettin dibek,,130,120,"Dibek kahvesi, yumuşak içim.",evet,evet,hayır,evet,3,hayır
+Kahveler,Menengiç,,130,120,"Menengiç (çitlembik), sütle pişer.",evet,hayır,hayır,evet,4,hayır
+Kahveler,Damla sakızlı Türk kahvesi,,130,120,Damla sakızı kokusuyla.,evet,hayır,hayır,hayır,5,hayır
+Kahveler,Sütlü Türk kahvesi,,130,120,Sütle pişer.,evet,hayır,hayır,hayır,6,hayır
+Sıcak içecekler,Salep,,140,130,Kış ürünü.,hayır,hayır,hayır,hayır,10,hayır
+Sıcak içecekler,Sıcak çikolata,,140,130,Kahve içmeyene.,hayır,hayır,hayır,hayır,11,hayır
+Sıcak içecekler,Çay,,50,50,Kapaklı bardakta da olur.,hayır,hayır,hayır,evet,12,hayır
+Billur Köşesi,Taze çekilmiş Türk kahvesi,100 gr,,96,"Tezgâhta çekilir, tartıda tartılır; pakete çekim tarihi yazılır.",hayır,hayır,hayır,evet,20,hayır
+Billur Köşesi,Taze çekilmiş Türk kahvesi,250 gr,,240,,hayır,hayır,hayır,evet,20,hayır
+Billur Köşesi,Taze çekilmiş Türk kahvesi,500 gr,,480,,hayır,hayır,hayır,evet,20,hayır
+Billur Köşesi,Taze çekilmiş Türk kahvesi,1 kg,,960,,hayır,hayır,hayır,evet,20,hayır
+Billur Köşesi,Necmettin dibek kahvesi,100 gr,,96,Dibek kahvesi.,hayır,hayır,hayır,evet,21,hayır
+Billur Köşesi,Necmettin dibek kahvesi,250 gr,,240,,hayır,hayır,hayır,evet,21,hayır
+Billur Köşesi,Necmettin dibek kahvesi,500 gr,,480,,hayır,hayır,hayır,evet,21,hayır
+Billur Köşesi,Damla sakızlı kahve,100 gr,,200,Paket.,hayır,hayır,hayır,evet,22,hayır
+Billur Köşesi,Osmanlı kahvesi,100 gr,,200,Paket.,hayır,hayır,hayır,evet,23,hayır
+Billur Köşesi,Sütlü menengiç kahvesi,250 gr,,200,Paket.,hayır,hayır,hayır,evet,24,hayır
+Billur Köşesi,Damla sakızlı çifte kavrulmuş lokum,75 gr,,50,Kahvenin yanına.,hayır,hayır,hayır,evet,25,hayır
+Billur Köşesi,Damla sakızlı çifte kavrulmuş lokum,400 gr,,300,,hayır,hayır,hayır,evet,25,hayır
+Billur Köşesi,Damla sakızlı Antep fıstıklı lokum,400 gr,,400,Eve kutu.,hayır,hayır,hayır,evet,26,hayır
+Billur Köşesi,Damla sakızı yağlı macun,300 gr,,250,Kavanoz.,hayır,hayır,hayır,evet,27,hayır
+Billur Köşesi,Damla sakızı yağlı macun,600 gr,,400,,hayır,hayır,hayır,evet,27,hayır
+Billur Köşesi,Salep (toz),200 gr,,200,Eve salep.,hayır,hayır,hayır,evet,28,hayır
+Billur Köşesi,Sıcak çikolata (toz),200 gr,,200,,hayır,hayır,hayır,evet,29,hayır
+Billur Köşesi,Premium çikolatalı gofret,kutu,,230,Hediyelik kutu.,hayır,hayır,hayır,evet,30,hayır
+Hediye kutuları,Necmettin dibek Türk kahvesi paketi,,,1038,Hazır hediye kutusu.,hayır,hayır,hayır,evet,40,hayır
+Hediye kutuları,Premium Türk kahvesi paketi,,,1070,Hazır hediye kutusu.,hayır,hayır,hayır,evet,41,hayır
+Hediye kutuları,Osmanlı esintili Türk kahvesi paketi,,,1038,Hazır hediye kutusu.,hayır,hayır,hayır,evet,42,hayır

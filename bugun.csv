@@ -1,0 +1,3 @@
+yemek,gun,saat_baslangic,saat_bitis,fiyat,porsiyon,kalan_porsiyon,durum,on_siparis,on_siparis_son,tarih,aciklama,onaylandi
+Yağlama,Çarşamba,17:00,21:00,,40,,var,hayır,,,Akşam dönüşüne paket.,hayır
+Mantı,Cumartesi,12:00,15:00,,50,,var,evet,Cuma 20:00,,Ön siparişle ayrılır; kalanı tezgâhta.,hayır
