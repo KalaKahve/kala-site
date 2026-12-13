@@ -448,7 +448,7 @@
   <div id="sheet-kok"></div>
 
   <div class="duyuru-perde" id="acilis-pencere" role="dialog" aria-modal="true" aria-labelledby="duyuru-baslik" hidden>
-      <button type="button" class="duyuru-kapat" data-duyuru-kapat aria-label="Kapat">&times;</button>
+    <button type="button" class="duyuru-kapat" data-duyuru-kapat aria-label="Kapat">&times;</button>
     <div class="duyuru-kutu">
       <span class="duyuru-amblem" data-amblem="#4A0F18" aria-hidden="true"></span>
       <p class="duyuru-ust">Çok yakında · Göztepe</p>
@@ -458,13 +458,36 @@
       <p>Göztepe'de, mahallenizin yeni Türk kahvesi dükkânı çok yakında sizinle.</p>
       <p class="duyuru-el">Kendine bir kahve vakti ayır.</p>
       <p class="duyuru-etiket">#KALA #KALAVakti #Göztepe #TürkKahvesi #MahalleninKahvecisi</p>
-      <button type="button" class="btn" data-duyuru-kapat>Siteye göz at</button>
+      <a class="btn duyuru-ig" href="https://www.instagram.com/kalakahvesi/" target="_blank" rel="noopener">Instagram'da takip et · @kalakahvesi</a>
+      <button type="button" class="btn duyuru-gec" data-duyuru-kapat>Siteye göz at</button>
     </div>
   </div>
   <script>
   (function () {
-    var ANAHTAR = "kala-duyuru-1";
+    /* ====== AÇILIŞ AYARI ======
+       true  = "Çok yakında" modu: site bulanık, duyuru kapatılamaz (site henüz açık değil).
+       false = Site açık: duyuru her ziyaretçiye bir kez çıkar, kapatılabilir.
+       Siteyi açarken sadece aşağıdaki true'yu false yapman yeterli. */
+    var YAKINDA_MODU = true;
+
+    var ANAHTAR = "kala-duyuru-1", ONIZ = "kala_yakinda_onizleme";
     var d = document.getElementById("acilis-pencere");
+    var param = new URLSearchParams(location.search);
+    try {
+      if (param.get("onizleme") === "1") localStorage.setItem(ONIZ, "1");
+      if (param.get("onizleme") === "0") localStorage.removeItem(ONIZ);
+      /* Mirac'ın kendi cihazında ?onizleme=1 ile tam site görünür */
+      if (localStorage.getItem(ONIZ)) YAKINDA_MODU = false;
+    } catch (e) {}
+
+    if (YAKINDA_MODU) {
+      d.classList.add("kapali-mod");
+      d.removeAttribute("aria-modal");
+      document.body.classList.add("yakinda-modu", "duyuru-acik");
+      d.hidden = false;
+      return;
+    }
+
     try { if (localStorage.getItem(ANAHTAR)) return; } catch (e) {}
     function kapat() {
       d.hidden = true; document.body.classList.remove("duyuru-acik");
