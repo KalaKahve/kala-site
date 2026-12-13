@@ -447,6 +447,42 @@
   <div class="alt-cubuk" id="alt-cubuk" hidden><div class="kap dar" id="alt-cubuk-icerik"></div></div>
   <div id="sheet-kok"></div>
 
+  <div class="duyuru-perde" id="acilis-pencere" role="dialog" aria-modal="true" aria-labelledby="duyuru-baslik" hidden>
+      <button type="button" class="duyuru-kapat" data-duyuru-kapat aria-label="Kapat">&times;</button>
+    <div class="duyuru-kutu">
+      <span class="duyuru-amblem" data-amblem="#4A0F18" aria-hidden="true"></span>
+      <p class="duyuru-ust">Çok yakında · Göztepe</p>
+      <h2 id="duyuru-baslik">KALA.</h2>
+      <p>Her şeyin hızlandığı bir dünyada, biraz yavaşlamak için bir yer hayal ettik.</p>
+      <p>Kahvenin aceleye gelmediği, sohbetin yarım kalmadığı, zamanın bir fincanla anlam kazandığı bir yer…</p>
+      <p>Göztepe'de, mahallenizin yeni Türk kahvesi dükkânı çok yakında sizinle.</p>
+      <p class="duyuru-el">Kendine bir kahve vakti ayır.</p>
+      <p class="duyuru-etiket">#KALA #KALAVakti #Göztepe #TürkKahvesi #MahalleninKahvecisi</p>
+      <button type="button" class="btn" data-duyuru-kapat>Siteye göz at</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var ANAHTAR = "kala-duyuru-1";
+    var d = document.getElementById("acilis-pencere");
+    try { if (localStorage.getItem(ANAHTAR)) return; } catch (e) {}
+    function kapat() {
+      d.hidden = true; document.body.classList.remove("duyuru-acik");
+      try { localStorage.setItem(ANAHTAR, "1"); } catch (e) {}
+      document.removeEventListener("keydown", tus);
+    }
+    function tus(e) { if (e.key === "Escape") kapat(); }
+    setTimeout(function () {
+      d.hidden = false; document.body.classList.add("duyuru-acik");
+      d.querySelector(".duyuru-kapat").focus();
+      document.addEventListener("keydown", tus);
+    }, 800);
+    d.addEventListener("click", function (e) {
+      if (e.target === d || e.target.hasAttribute("data-duyuru-kapat")) kapat();
+    });
+  })();
+  </script>
+
   <script src="ayarlar.js"></script>
   <script src="csv.js"></script>
   <script src="logo.js"></script>
