@@ -16,7 +16,7 @@ window.KALA_AYARLAR = {
     duyurular: "",
     ayarlar: ""
   },
-  yedekKlasoru: "veri-yedek/",
+  yedekKlasoru: "",
 
   // Marka planı (13 Aralık): kemer içinde kum saati ana amblem. Tescil kontrolü sürüyorsa true yapın (rozet kaybolur). Logo çizimi: js/logo.js
   logoTaslakRozeti: false,
